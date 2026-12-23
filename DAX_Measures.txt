@@ -1,0 +1,22 @@
+POWER BI DAX MEASURES
+Create a table called Sales from the imported dataset, then add these measures:
+
+Total Sales = SUM(Sales[Sales_INR])
+
+Total Profit = SUM(Sales[Profit_INR])
+
+Total Orders = DISTINCTCOUNT(Sales[Order_ID])
+
+Total Quantity = SUM(Sales[Quantity])
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+Total Customers = DISTINCTCOUNT(Sales[Customer_ID])
+
+Average Discount = AVERAGE(Sales[Discount])
+
+NOTE: If your table name is different, replace Sales with your table name.
+Format Total Sales, Total Profit and Average Order Value as Currency (₹).
+Format Profit Margin % and Average Discount as Percentage.
